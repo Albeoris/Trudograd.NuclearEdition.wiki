@@ -15,6 +15,7 @@ Changes behavior when a character is holding a scanner in the main slot.
 Some changes are **turned off by default**. To enable them you need to edit the [[configuration file|Features/Configuration]].
 
 Now you can switch to highlighting mode from scanner mode without removing it from your hands.
+<br/>
 
 ### `Scanner.DoNotHighlightEmptyContainers = true`
 
