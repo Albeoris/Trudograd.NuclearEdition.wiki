@@ -1,13 +1,13 @@
+## Better camera control
+
+Now you can follow the character by holding down the **Move camera to the character** button (**Tab**).
+
 ## Better highlight containers and doors
 Changed highlight color of environment objects.
 * **Empty** containers and robbed bodies - **Gray**.
 * **Locked** containers or doors - **Violet**.
 
 <br/>_**KB:** Not working for scripted objects like the First Door_
-
-## Better camera control
-
-Now you can follow the character by holding down the **Move camera to the character** button (**Tab**).
 
 ## Better scanner
 
