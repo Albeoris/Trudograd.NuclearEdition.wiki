@@ -1,7 +1,7 @@
 To enable certain changes made by this modification, you must explicitly do this through the configuration file.
 
 ### Location of configuration file:
-`%appdata%\..\LocalLow\AtomTeam\Atom_Trudograd\Mods\NuclearEdition\Config.txt`
+`ATOM RPG Trudograd\BepInEx\plugins\Config.txt`
 
 ### Editing of configuration file:
 You can use any text editor to edit the configuration file.
